@@ -48,7 +48,7 @@ $('orderForm').addEventListener('submit',async e=>{
   `Разом: ${order.total} грн`
  ].filter(Boolean).join('\n');
  // Integration point: set ORDER_ENDPOINT in this file when the shop's order API/CRM endpoint is ready.
- const ORDER_ENDPOINT='/api/orders';
+ const ORDER_ENDPOINT='https://domino-shop.onrender.com/api/orders';
  if(ORDER_ENDPOINT){
    try{
     const r=await fetch(ORDER_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(order)});
