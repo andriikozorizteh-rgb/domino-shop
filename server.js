@@ -5,6 +5,10 @@ const path = require('path');
 
 const app = express();
 app.use((req, res, next) => {
+    console.log('ЗАПИТ:', req.method, req.url);
+    next();
+});
+app.use((req, res, next) => {
     res.setHeader('Access-Control-Allow-Origin', 'https://andriikozorizteh-rgb.github.io');
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
