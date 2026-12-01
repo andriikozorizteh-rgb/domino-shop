@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DOMINO SHOP — органайзери для зручного зберігання речей.">
+<title>DOMINO SHOP — органайзери для дому</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#"><span>◈</span> DOMINO <b>SHOP</b></a>
+  <nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка й оплата</a></nav>
+  <button class="cart-top" id="openCart">Кошик <span id="count">0</span></button>
+</header>
+<section class="hero">
+  <div><small class="eyebrow">ЗРУЧНЕ ЗБЕРІГАННЯ ЩОДНЯ</small>
+    <h1>Більше порядку.<br><i>Менше зайвого.</i></h1>
+    <p>Практичні органайзери для шафи, гардероба та дому.</p>
+    <a class="btn" href="#catalog">Обрати органайзер <span>→</span></a>
+  </div>
+  <div class="hero-image"><img src="images/large_beige_empty.webp" alt="Бежевий органайзер із віконцем"></div>
+</section>
+<main id="catalog">
+  <div class="section-heading"><div><small class="eyebrow">НАШ АСОРТИМЕНТ</small><h2>Обери свій органайзер</h2></div><p>Продумані рішення для зберігання речей</p></div>
+  <div class="grid">
+    <article class="card">
+      <div class="product-photo"><img id="smallPhoto" class="zoomable" src="images/small_blue_front.webp" alt="Малий органайзер із віконцем"></div>
+      <div class="info">
+        <div class="title-row"><h3>Органайзер із віконцем</h3><strong>299 ₴</strong></div>
+        <p>Компактний органайзер із прозорою передньою частиною.</p>
+        <p class="spec">Розмір: 27 × 16 см<br><span>Глибину уточнюємо</span></p>
+        <label>Колір: <b id="colorText">Синій квітковий</b></label>
+        <div class="swatches">
+          <button class="dot blue active" data-color="blue" aria-label="Синій квітковий" title="Синій квітковий"></button>
+          <button class="dot pink" data-color="pink" aria-label="Рожевий квітковий" title="Рожевий квітковий"></button>
+          <button class="dot green" data-color="green" aria-label="Зелений квітковий" title="Зелений квітковий"></button>
+        </div>
+        <button class="add" data-name="Малий органайзер із віконцем" data-price="299">Додати в кошик</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="product-photo"><img id="largePhoto" class="zoomable" src="images/large_beige_empty.webp" alt="Великий бежевий органайзер, порожній"></div>
+      <div class="info">
+        <div class="title-row"><h3>Великий органайзер</h3><strong>349 ₴</strong></div>
+        <p>Місткий органайзер із прозорим віконцем для зручного зберігання.</p>
+        <p class="spec">Розмір: 41 × 28 × 17 см</p>
+        <p class="spec">Матеріал: нетканий матеріал</p>
+        <label>Колір: <b>Бежевий</b></label>
+        <div class="swatches"><span class="dot beige" aria-label="Бежевий"></span></div>
+        <button class="add" data-name="Великий бежевий органайзер" data-price="349">Додати в кошик</button>
+      </div>
+    </article>
+  </div>
+</main>
+<section id="delivery"><div><small class="eyebrow">ЗРУЧНО ТА ПРОСТО</small><h2>Доставка й оформлення</h2><p>Оформлюй замовлення на сайті та вкажи місто й номер відділення або поштомата Нової пошти.</p></div></section>
+<footer>DOMINO SHOP <span>·</span> Порядок у кожній деталі</footer>
+
+<div class="shade" id="shade"></div>
+<aside id="cart" aria-label="Кошик">
+  <button id="closeCart" class="x" aria-label="Закрити">×</button>
+  <h2>Ваш кошик</h2><div id="items" class="cart-items">Кошик порожній</div>
+  <div class="cart-total">Разом: <b><span id="total">0</span> грн</b></div>
+  <button class="btn full" id="checkout" disabled>Перейти до оформлення</button>
+</aside>
+
+<div class="modal-shade" id="checkoutShade">
+  <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button id="closeCheckout" class="x" aria-label="Закрити">×</button>
+    <small class="eyebrow">ЩЕ ОДИН КРОК</small><h2 id="checkoutTitle">Оформлення замовлення</h2>
+    <div id="checkoutSummary" class="checkout-summary"></div>
+    <form id="orderForm">
+      <div class="form-grid">
+        <label>Прізвище *<input name="surname" autocomplete="family-name" required placeholder="Ваше прізвище"></label>
+        <label>Ім’я *<input name="firstName" autocomplete="given-name" required placeholder="Ваше ім’я"></label>
+      </div>
+      <label>Номер телефону *<input name="phone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="+380 __ ___ __ __"></label>
+      <h3 class="form-subtitle">Доставка Новою поштою</h3>
+      <label>Місто *<input name="city" required placeholder="Наприклад, Київ"></label>
+      <label>Відділення або поштомат № *<input name="branch" required placeholder="Наприклад, відділення № 12 або поштомат № 5"></label>
+      <label class="comment-label">Коментар до замовлення <textarea name="comment" rows="2" placeholder="Необов’язково"></textarea></label>
+      <label class="no-call"><input type="checkbox" name="noCall" id="noCall"><span><b>Не телефонувати мені</b><small>Прошу оформити замовлення без телефонного дзвінка. Будь ласка, використовуйте вказані дані для доставки та зв’язку за потреби.</small></span></label>
+      <p class="form-note">Поля зі * обов’язкові. Номер телефону потрібен для оформлення доставки Новою поштою.</p>
+      <button class="btn full" type="submit">Підтвердити замовлення</button>
+    </form>
+    <div id="orderResult" class="order-result" hidden></div>
+  </section>
+</div>
+<div class="image-viewer" id="imageViewer"><button id="closeViewer" class="x" aria-label="Закрити">×</button><img id="viewerImage" alt="Збільшене фото товару"></div>
+<script src="script.js"></script>
+</body></html>
