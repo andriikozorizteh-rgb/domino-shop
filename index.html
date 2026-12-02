@@ -74,8 +74,32 @@
       </div>
       <label>Номер телефону *<input name="phone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="+380 __ ___ __ __"></label>
       <h3 class="form-subtitle">Доставка Новою поштою</h3>
-      <label>Місто *<input name="city" required placeholder="Наприклад, Київ"></label>
-      <label>Відділення або поштомат № *<input name="branch" required placeholder="Наприклад, відділення № 12 або поштомат № 5"></label>
+      <label class="np-field">
+    Місто *
+    <input
+        type="text"
+        id="npCity"
+        name="city"
+        required
+        autocomplete="off"
+        placeholder="Почніть вводити назву міста"
+    >
+    <div id="npCityResults" class="np-results"></div>
+</label>
+
+<label class="np-field">
+    Відділення або поштомат *
+    <input
+        type="text"
+        id="npWarehouse"
+        name="branch"
+        required
+        autocomplete="off"
+        disabled
+        placeholder="Спочатку оберіть місто"
+    >
+    <div id="npWarehouseResults" class="np-results"></div>
+</label>
       <label class="comment-label">Коментар до замовлення <textarea name="comment" rows="2" placeholder="Необов’язково"></textarea></label>
       <label class="no-call"><input type="checkbox" name="noCall" id="noCall"><span><b>Не телефонувати мені</b><small>Прошу оформити замовлення без телефонного дзвінка. Будь ласка, використовуйте вказані дані для доставки та зв’язку за потреби.</small></span></label>
       <p class="form-note">Поля зі * обов’язкові. Номер телефону потрібен для оформлення доставки Новою поштою.</p>
