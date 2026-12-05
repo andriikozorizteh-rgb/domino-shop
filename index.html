@@ -238,7 +238,7 @@ $('orderForm').addEventListener('submit', async event => {
     Object.keys(quantities).forEach(id => quantities[id] = 0);
     render();
   } catch (error) {
-    result.textContent = 'Не вдалося надіслати заявку. Перевірте підключення та спробуйте ще раз.';
+   result.textContent = `Помилка: ${error.message}`;
     result.hidden = false;
     console.error(error);
   } finally {
