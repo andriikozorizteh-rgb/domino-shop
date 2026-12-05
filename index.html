@@ -206,7 +206,7 @@ $('orderForm').addEventListener('submit', async event => {
   if (!order.count) return;
   const firstName = $('customerName').value.trim();
   const phone = $('customerPhone').value.trim();
-  if (firstName.length < 2 || phone.replace(/\D/g, '').length < 10) {
+  if (firstName.length < 2 || phone.replace(/\D/g, '').length < 9) {
     alert('Перевірте ім’я та номер телефону.');
     return;
   }
