@@ -234,7 +234,7 @@ $('orderForm').addEventListener('submit', async event => {
     if (!response.ok || !data.success) throw new Error(data.error || 'Не вдалося надіслати заявку');
     result.textContent = `Дякуємо, ${firstName}! Заявку отримано. Менеджер зателефонує для підтвердження.`;
     result.hidden = false;
-    event.currentTarget.reset();
+    $('orderForm').reset();
     Object.keys(quantities).forEach(id => quantities[id] = 0);
     render();
   } catch (error) {
